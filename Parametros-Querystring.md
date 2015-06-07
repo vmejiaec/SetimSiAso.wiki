@@ -15,4 +15,6 @@ El código detrás del querystring:
     _EntidadId = Request.QueryString.GetValueOrDefault("EntidadId", -1);
     _senderPaginaIndex = Request.QueryString.GetValueOrDefault("paginaIndex", 0);
 
-De esta forma se pueden obtener los datos incluso con valor por defecto cuando no existen.
+De esta forma se pueden obtener los datos incluso con valor por defecto cuando no existen. Y cuándo se quiere enviar los parámetros desde un botón:
+
+    Response.Redirect(Globals.NavigateURL("", "paginaIndex", _senderPaginaIndex.ToString()));
