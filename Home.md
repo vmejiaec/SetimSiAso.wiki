@@ -1,3 +1,4 @@
 ##Apuntes:
 
-* [[Parametros Querystring]] Enviar parámetros en el querystring de la llamada a otra página desde un DataGrid 
+* [[Parametros Querystring]] Enviar parámetros en el querystring de la llamada a otra página desde un DataGrid.
+* [[Acceder al Footer]] Cómo acceder a los objetos del Footer de un DataGrid.
