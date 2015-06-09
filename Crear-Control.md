@@ -10,17 +10,13 @@ Heredar el control del módulo DNN
 
     public partial class asoSocio_ConfigAportes : ModuleUserControlBase
 
-3. Crear las variables básicas
-
--
+Crear las variables básicas
 
     private int _UserID;
     private int _EntidadId;
     private readonly asoSocioControl _EntidadControl = new asoSocioControl();
 
-4. Recuperar el Id de la entidad que viene en el QueryString
-
--
+Recuperar el Id de la entidad que viene en el QueryString
 
     protected override void OnLoad(EventArgs e)
     {
@@ -35,9 +31,7 @@ Heredar el control del módulo DNN
         }
     }
 
-5. Preparar la función de carga de datos en los campos de la página
-
--
+Preparar la función de carga de datos en los campos de la página
 
     // Carga el formulario con los datos de un objeto
     protected void ColocarDatosEnFormulario(int entidadId)
@@ -51,9 +45,7 @@ Heredar el control del módulo DNN
     tbNombre.Text = o.Users_Nombre;
     }
 
-6. En el archivo ascx se registran los controles DNN
-
--
+En el archivo ascx se registran los controles DNN
 
     <%@ Register Assembly="DotNetNuke.WebControls" Namespace="DotNetNuke.UI.WebControls" TagPrefix="DNN" %>
     <%@ Register TagPrefix="dnn" TagName="Label" Src= "~/controls/LabelControl.ascx" %>
@@ -61,9 +53,7 @@ Heredar el control del módulo DNN
     <%@ Register TagPrefix="dnn" Namespace="DotNetNuke.UI.WebControls" Assembly="DotNetNuke" %>
     <%@ Register TagPrefix="telerik" Namespace="Telerik.Web.UI" Assembly="Telerik.Web.UI" %>
 
-7. Utilizar los campos coon <fieldset> y <div>
-
--
+Utilizar los campos coon <fieldset> y <div>
 
     <div id="Div1" class="dnnForm dnnClear">
         <asp:Label ID="Label1" runat="server" CssClass="dnnFormMessage dnnFormInfo" Text="Formulario para actualizar datos del socio." />
