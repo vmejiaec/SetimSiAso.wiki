@@ -1,6 +1,4 @@
-1. Poner los usings
-
--
+Poner los usings
 
     using System;
     using DotNetNuke.Common;
@@ -8,9 +6,7 @@
     using DotNetNuke.Collections;
     using SetimBasico;
 
-2. Heredar el control del módulo DNN
-
--
+Heredar el control del módulo DNN
 
     public partial class asoSocio_ConfigAportes : ModuleUserControlBase
 
