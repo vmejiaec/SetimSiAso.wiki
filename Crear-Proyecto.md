@@ -9,7 +9,7 @@ Copiar el archivo `Module.build` y modificar la sección `<ModuleFolderName>`:
     <PropertyGroup>
       <WebsitePath>C:\websites\dnndev.me</WebsitePath>
       <WebsiteBinPath>$(WebsitePath)\bin</WebsiteBinPath>
-      <ModuleFolderName>$(WebsitePath)\DesktopModules\Setim\ModListas</ModuleFolderName>
+      <ModuleFolderName>$(WebsitePath)\DesktopModules\Setim\SetimMod_|Tabla base|</ModuleFolderName>
     </PropertyGroup>
 
 Descargar el proyecto ( `Unload Project` ) Editar el archivo del proyecto `SetimMod_Listas.csproj` y añadir al final:  
