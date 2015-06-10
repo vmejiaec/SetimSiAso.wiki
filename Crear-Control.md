@@ -53,7 +53,24 @@ En el archivo ascx se registran los controles DNN
     <%@ Register TagPrefix="dnn" Namespace="DotNetNuke.UI.WebControls" Assembly="DotNetNuke" %>
     <%@ Register TagPrefix="telerik" Namespace="Telerik.Web.UI" Assembly="Telerik.Web.UI" %>
 
-Utilizar los campos coon <fieldset> y <div>
+Desde el control ascx se debe agregar la librería al inicio:
+
+    <script src="/Resources/Shared/scripts/autoNumeric-2.0-BETA.js" type="text/javascript"></script>
+
+Y luego se usa jQuery para aplicar el formato a los campos marcados
+
+    <%--Funcion para poner el formato numérico a los campos de Valor--%>
+    <script type="text/javascript">
+        jQuery(function ($) {
+            $('input[class=TextBox_Setim_Valor]').autoNumeric('init', { aSep: '.', aDec: ',' });
+        });
+    </script>
+
+Y para aplicar el formato numérico a los campos se debe marcar con el atributo:
+
+    <asp:TextBox runat="server" ID="tbValor_Accion" CssClass="TextBox_Setim_Valor" />
+
+Utilizar los campos con <fieldset> y <div>
 
     <div id="Div1" class="dnnForm dnnClear">
         <asp:Label ID="Label1" runat="server" CssClass="dnnFormMessage dnnFormInfo" Text="Formulario para actualizar datos del socio." />
