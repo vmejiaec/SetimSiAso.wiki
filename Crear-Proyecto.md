@@ -15,3 +15,12 @@ Descargar el proyecto ( `Unload Project` ) Editar el archivo del proyecto `Setim
     <Import Project="Module.build" />
 
 Volver a cargar el proyecto ( `Reload Project` )
+
+Añadir las referencias a la capa ADL y a los dlls de DotNetNuke
+
+    SetimADL
+    SetimBasico
+    DotNetNuke
+    DotNetNuke.Web
+    DotNetNuke.WebControls
+    DotNetNuke.WebUtility
