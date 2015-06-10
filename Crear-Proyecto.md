@@ -24,3 +24,4 @@ Añadir las referencias a la capa ADL y a los dlls de DotNetNuke
     DotNetNuke.Web
     DotNetNuke.WebControls
     DotNetNuke.WebUtility
+    Telerik.Web.UI
