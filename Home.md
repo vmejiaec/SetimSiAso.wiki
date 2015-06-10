@@ -6,3 +6,4 @@
 * [[Crear Control]] Pasos para crear un User Control
 * [[Para depurar SQL]] Configuración para depurar SQL y evitar el error.
 * [[Para usar la libreria JavaScript autoNumeric]] Cómo incrustar en DNN la librería
+* [[Validacion dato requerido]] Poner la validación con marcas del estilo DNN
