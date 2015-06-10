@@ -1,0 +1,17 @@
+Crear un proyecto asp Web vacío
+
+Crear la carpeta `App_LocalResources`
+
+Copiar el archivo `Module.build` y modificar la sección `<ModuleFolderName>`:
+
+    <PropertyGroup>
+      <WebsitePath>C:\websites\dnndev.me</WebsitePath>
+      <WebsiteBinPath>$(WebsitePath)\bin</WebsiteBinPath>
+      <ModuleFolderName>$(WebsitePath)\DesktopModules\Setim\ModListas</ModuleFolderName>
+    </PropertyGroup>
+
+Descargar el proyecto ( `Unload Project` ) Editar el archivo del proyecto `SetimMod_Listas.csproj` y añadir al final:  
+
+    <Import Project="Module.build" />
+
+Volver a cargar el proyecto ( `Reload Project` )
