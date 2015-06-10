@@ -2,6 +2,8 @@ Crear un proyecto asp Web vacío
 
 Crear la carpeta `App_LocalResources`
 
+Copiar el archivo `module.css` y vaciarlo.
+
 Copiar el archivo `Module.build` y modificar la sección `<ModuleFolderName>`:
 
     <PropertyGroup>
