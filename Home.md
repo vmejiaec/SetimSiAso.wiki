@@ -3,3 +3,4 @@
 * [[Parametros Querystring]] Enviar parámetros en el querystring de la llamada a otra página desde un DataGrid.
 * [[Acceder al Footer]] Cómo acceder a los objetos del Footer de un DataGrid.
 * [[Crear Control]] Pasos para crear un User Control
+* [[Para depurar SQL]] Configuración para depurar SQL y evitar el error.
