@@ -1,4 +1,4 @@
-Para poner el link en un botón usando la primera columna de la lista:
+Tomado de [aqui](http://www.adefwebserver.com/dotnetnukehelp/NavigateURL/). Para poner el link en un botón usando la primera columna de la lista:
 
     case "Select":
         paginaEstado.dgMasterItemIndex = e.Item.ItemIndex;
