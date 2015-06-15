@@ -7,3 +7,4 @@
 * [[Para depurar SQL]] Configuración para depurar SQL y evitar el error.
 * [[Para usar la libreria JavaScript autoNumeric]] Cómo incrustar en DNN la librería
 * [[Validacion dato requerido]] Poner la validación con marcas del estilo DNN
+* [[Construir un URL con DNN]] Uso de Response.Redirect(Globals.NavigateURL)
