@@ -6,5 +6,6 @@
 * [[Crear Control]] Pasos para crear un User Control
 * [[Para depurar SQL]] Configuración para depurar SQL y evitar el error.
 * [[Para usar la libreria JavaScript autoNumeric]] Cómo incrustar en DNN la librería
+* [[Registrar librerias jQuery]] Muy importante para la función dnnConfirm
 * [[Validacion dato requerido]] Poner la validación con marcas del estilo DNN
 * [[Construir un URL con DNN]] Uso de Response.Redirect(Globals.NavigateURL)
