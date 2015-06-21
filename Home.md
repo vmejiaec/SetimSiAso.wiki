@@ -9,3 +9,4 @@
 * [[Registrar librerias jQuery]] Muy importante para la función dnnConfirm
 * [[Validacion dato requerido]] Poner la validación con marcas del estilo DNN
 * [[Construir un URL con DNN]] Uso de Response.Redirect(Globals.NavigateURL)
+* [[Respaldo de llamada Java Scrip]] para el autocompletar
