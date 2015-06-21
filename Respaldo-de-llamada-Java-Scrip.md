@@ -54,3 +54,20 @@
                 });
 
             });
+
+            jQuery.ajax({
+                type: "POST",
+                async: "false",
+                url: location.href,
+                dataType: "json",
+                data: ({'FUNCTION': 'FunctionName', 'param0': '1' }),
+                success: function(data) {
+                },
+                error: function(XMLHttpRequest, textStatus, errorThrown) {
+                },
+                beforeSend: function(xhr) {
+                    xhr.setRequestHeader("X-OFFICIAL-REQUEST", "TRUE");//Used to ID as a AJAX Request
+                },
+                complete: function(XMLHttpRequest, textStatus) {
+                }
+            }); 
