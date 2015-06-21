@@ -17,3 +17,40 @@
 
                 ;
             });
+
+
+
+            $(function () {
+                $("#<%= tbasoSocio_Nombre.ClientID %>").autocomplete({
+                    source: function (request, response) {
+                        $.ajax({
+                            url: "GroupList.asmx/FetchGroupIDList",
+                            data: "{ 'groupname': '" + request.term + "' }",
+                            dataType: "json",
+                            cache: false,
+                            type: "POST",
+                            contentType: "application/json; charset=utf-8",
+                            dataFilter: function (data) { return data; },
+                            success: function (data) {
+                                response($.map(data.d, function (item) {
+                                    return {
+                                        label: item.GroupName,
+                                        value: item.ID
+                                    }
+                                }))
+                            },
+
+                            error: function (XMLHttpRequest, textStatus, errorThrown) {
+                                extStatus);
+                            }
+                        });
+                    },
+                    select: function (event, ui) {
+                        var selectedObj = ui.item;
+                        $('#uniID').val(selectedObj.value);
+                        return false;
+                    },
+                    minLength: 1
+                });
+
+            });
