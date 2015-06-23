@@ -10,3 +10,4 @@
 * [[Validacion dato requerido]] Poner la validación con marcas del estilo DNN
 * [[Construir un URL con DNN]] Uso de Response.Redirect(Globals.NavigateURL)
 * [[Respaldo de llamada Java Scrip]] para el autocompletar
+* [[Primera versión de autocompletar]] con llamada manual con ajax
