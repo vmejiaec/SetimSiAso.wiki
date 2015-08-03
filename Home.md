@@ -5,6 +5,7 @@
 * [[Crear Proyecto]] Pasos para crear un proyecto vacío
 * [[Crear Control]] Pasos para crear un User Control
 * [[Crear Módulo DNN]] Pasos para crear un módulo en DNN, método fácil. 
+* [[Llamar a reportes]] Usar report viewer con DNN.
 * [[Para depurar SQL]] Configuración para depurar SQL y evitar el error.
 * [[Para usar la libreria JavaScript autoNumeric]] Cómo incrustar en DNN la librería
 * [[Registrar librerias jQuery]] Muy importante para la función dnnConfirm
